@@ -1,0 +1,18 @@
+1. Pick an article from the list. Mark it with your name in the table.
+  * You can submit an article of your choice instead, if it aligns with the class, or with your thesis research subject. Discuss with the teacher beforehand to receive an approval.
+2. Prepare and publish a translation for a fragment of at least 3000 characters long.
+
+Article | Student | Translation |
+--------|---------|-------------|
+1. F. Bellard. QEMU, a Fast and Portable Dynamic Translator <br/>// FREENIX Track: 2005 USENIX Annual Technical Conference. — 2005. <br/> [paper](http://www.usenix.org/publications/library/proceedings/usenix05/tech/freenix/full_papers/bellard/bellard.pdf) | _insert your name here_ | 
+2. D. Mihoka D., S. Shwartsman. Virtualization Without Direct <br/> Execution or Jitting: Designing a Portable Virtual Machine Infrastructure <br/>// ISCA-35 Proceedings of the 1st Workshop on Architectural <br/>and Microarchitectural Support for Binary Translation. — 2008.<br/> [paper](http://bochs.sourceforge.net/Virtualization_Without_Hardware_Final.pdf)  | |
+3. Simics: A Full System Simulation Platform / <br/> P. S. Magnusson, M. Christensson, J. Eskilson, D. Forsgren, G. Hållberg, <br/>J. Högberg, F. Larsson, A. Moestedt, B. Werner <br/>// Computer. — Los Alamitos, CA, USA, 2002. — Pp. 50—58. — <br/> [paper](http://atakua.doesntexist.org/wordpress/wp-content/uploads/2014/09/00982916.pdf) |  |
+4. Architecture implementation using the machine description language LISA <br/>/ O. Schliebusch, A. Hoffmann, A. Nohl, G. Braun, H. Meyr <br/>// ASPDAC 02 Proceedings of the 2002 conference<br/> on Asia South Pacific design automation VLSI Design. <br/> 2002. — Pp. 239—244. — <br/> [paper](http://atakua.doesntexist.org/wordpress/wp-content/uploads/2014/09/00994928.pdf)  |  |
+5. Binary translation / R. L. Sites, A. Chernoff, M. B. Kirk, <br/>M. P. Marks, S.G. Robinson <br/>// Communications of the ACM. — 1993. — Vol. 36, № 2. Pp. 69—81. <br/> [paper](http://www.cis.upenn.edu/~cis570/papers/p69-sites.pdf) |   |
+6. Cain H.W. Precise and Accurate Processor Simulation. 2002. <br/> [paper](http://pages.cs.wisc.edu/~cain/pubs/caecw2002_final.pdf) |  |
+7. A. Fog. Stop the instruction set war. — 2009. <br/> [link](http://www.agner.org/optimize/blog/read.php?i=25) |  |
+8. IA-32 Execution Layer: a two-phase dynamic translator<br/> designed to support IA-32 applications on Itanium-based systems <br/>/ L.Baraz, T. Devor, O. Etzion, S. Goldenberg,<br/> A. Skaletsky, Y. Wang, Y. Zemach<br/> // In 36th International Symposium on <br/>Microarchitecture. — 2003. — Pp. 191—201.<br/> [paper](http://www.microarch.org/micro36/html/pdf/goldenberg-IA32ExecutionLayer.pdf) |  |
+9. Mckenney P. E. Memory Barriers: a Hardware <br/>View for Software Hackers. 2010. <br/> [paper](http://www.puppetmastertrading.com/images/hwViewForSwHackers.pdf) <br/>(large, for several people) |  |
+10. Topham N., Jones D. High speed CPU simulation<br/> using JIT binary translation // MOBS. — 2007. — <br/> http://homepages.inf.ed.ac.uk/npt/pubs/mobs-07.pdf  |   |
+11. Zsim: A Fast Architectural Simulator for ISA <br/>Design-Space Exploration <br/> / Y. Lifshitz, R. Cohn, I. Livni, O. Tabach, M. Charney, K. Hazelwood <br/>// 3rd Workshop on Infrastructures for Software/Hardware Co-Design. <br/>— Chamonix, France, 2011. — (WISH-3).<br/> [paper](http://www.cs.virginia.edu/kim/docs/wish11zsim.pdf)   |   |
+12. Alexey Veselyi, John Ayers. Early Hardware Register <br/>Validation with Simics // ITJ Vol 17, Issue 2, 2013. [lib.mipt.ru](http://lib.mipt.ru/book/283232/Douglas-S-Aarno-D-Engblom-J-Intel-Technology-Journal-Volume-17-Issue-2-2013.pdf) [also in paper] |   |
