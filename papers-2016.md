@@ -4,7 +4,7 @@
 
 Article | Student | Translation |
 --------|---------|-------------|
-1. F. Bellard. QEMU, a Fast and Portable Dynamic Translator <br/>// FREENIX Track: 2005 USENIX Annual Technical Conference. — 2005. <br/> [paper](http://www.usenix.org/publications/library/proceedings/usenix05/tech/freenix/full_papers/bellard/bellard.pdf) | _insert your name here_ | 
+1. F. Bellard. QEMU, a Fast and Portable Dynamic Translator <br/>// FREENIX Track: 2005 USENIX Annual Technical Conference. — 2005. <br/> [paper](http://www.usenix.org/publications/library/proceedings/usenix05/tech/freenix/full_papers/bellard/bellard.pdf) | Anton Mitrokhin | 
 2. D. Mihoka D., S. Shwartsman. Virtualization Without Direct <br/> Execution or Jitting: Designing a Portable Virtual Machine Infrastructure <br/>// ISCA-35 Proceedings of the 1st Workshop on Architectural <br/>and Microarchitectural Support for Binary Translation. — 2008.<br/> [paper](http://bochs.sourceforge.net/Virtualization_Without_Hardware_Final.pdf)  | |
 3. Simics: A Full System Simulation Platform / <br/> P. S. Magnusson, M. Christensson, J. Eskilson, D. Forsgren, G. Hållberg, <br/>J. Högberg, F. Larsson, A. Moestedt, B. Werner <br/>// Computer. — Los Alamitos, CA, USA, 2002. — Pp. 50—58. — <br/> [paper](http://atakua.doesntexist.org/wordpress/wp-content/uploads/2014/09/00982916.pdf) |  |
 4. Architecture implementation using the machine description language LISA <br/>/ O. Schliebusch, A. Hoffmann, A. Nohl, G. Braun, H. Meyr <br/>// ASPDAC 02 Proceedings of the 2002 conference<br/> on Asia South Pacific design automation VLSI Design. <br/> 2002. — Pp. 239—244. — <br/> [paper](http://atakua.doesntexist.org/wordpress/wp-content/uploads/2014/09/00994928.pdf)  |  |
