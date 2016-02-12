@@ -1,4 +1,6 @@
+See [Issues](https://github.com/grigory-rechistov/interpreters-comparison/issues) page for individual tickets on the class assignments.
 
+### Initial ideas
 * Add new arithmetic instructions to the VM
 * Add procedure call/return mechanism
 * Add exceptions mechanism to VM
